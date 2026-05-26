@@ -4,6 +4,8 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.math.BigDecimal;
+
 @Table(name = "space")
 @Data
 @Builder // Patron de diseño Builder
@@ -12,7 +14,7 @@ import lombok.NoArgsConstructor;
 public class Space {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private id;
+    private Long id;
 
     @Column(name = "name")
     private String name;
@@ -21,7 +23,7 @@ public class Space {
     private int level;
 
     @Column(name = "type")
-    private String type;
+    private Enum type;
 
     @Column(name = "capacity")
     private Integer capacity;

@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="pncsegundoparcial" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="PncSegundoParcialApplication" />
+    <module name="pnc-segundo-parcial-00078623" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
